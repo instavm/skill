@@ -2,7 +2,7 @@
 name: use-instavm
 description: >
   Use InstaVM to run short-lived sandboxes and durable VMs, host apps, manage
-  storage, snapshots, shares, SSH access, desktop workflows, OpenAI Agents
+  storage, snapshots, control egress, shares, SSH access, desktop workflows, OpenAI Agents
   sandbox runs, and platform APIs. Trigger this when the user mentions
   InstaVM, instavm.io, the `instavm` Python SDK or CLI, `ssh instavm.dev`,
   app hosting, agent creation on InstaVM, OpenAI Agents sandboxing, or VM
